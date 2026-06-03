@@ -14,6 +14,7 @@
  */
 
 export const THEME_IDS = [
+  "iqrah",
   "violet",
   "emerald",
   "cobalt",
@@ -23,7 +24,7 @@ export const THEME_IDS = [
 
 export type ThemeId = (typeof THEME_IDS)[number];
 
-export const DEFAULT_THEME: ThemeId = "violet";
+export const DEFAULT_THEME: ThemeId = "iqrah";
 
 export const STORAGE_KEY = "wacrm.theme";
 
@@ -42,9 +43,15 @@ export interface ThemeMeta {
 
 export const THEMES: ReadonlyArray<ThemeMeta> = [
   {
+    id: "iqrah",
+    name: "Iqrah",
+    tagline: "Dedicated theme for Iqrah Speech and Hearing Centre.",
+    swatch: "oklch(0.62 0.16 162)",
+  },
+  {
     id: "violet",
     name: "Violet",
-    tagline: "The default — confident, slightly playful.",
+    tagline: "Confidence and clarity — slightly playful.",
     swatch: "oklch(0.526 0.247 293)",
   },
   {
