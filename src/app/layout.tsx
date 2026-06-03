@@ -13,10 +13,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "wacrm",
-    template: "%s — wacrm",
+    default: "Iqrah CRM",
+    template: "%s — Iqrah CRM",
   },
-  description: "Self-hostable CRM template for WhatsApp.",
+  description: "Dedicated CRM for Iqrah Speech and Hearing Centre.",
   robots: {
     index: false,
     follow: false,
@@ -32,19 +32,12 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#020617",
-  colorScheme: "dark",
+  themeColor: "#ffffff",
+  colorScheme: "light",
 };
 
 // Inline boot script — runs before React hydrates so the user's
-// chosen theme is on the <html> element before first paint. Without
-// this every page load flashes the default Violet for a frame before
-// the React tree mounts and applies the picked theme.
-//
-// Kept dependency-free (no imports, no JSX) — must be a string the
-// browser can run as a single <script>. Knowledge of valid theme IDs
-// is sourced from the THEME_IDS constant so adding a theme doesn't
-// silently break the boot path.
+// chosen theme is on the <html> element before first paint.
 const THEME_BOOT_SCRIPT = `
 (function(){
   try {
@@ -82,13 +75,13 @@ export default function RootLayout({
         <ThemeProvider>
           {children}
           <Toaster
-            theme="dark"
+            theme="light"
             position="top-right"
             toastOptions={{
               style: {
-                background: "rgb(30 41 59)",
-                border: "1px solid rgb(51 65 85)",
-                color: "white",
+                background: "white",
+                border: "1px solid #e2e8f0",
+                color: "#0f172a",
               },
             }}
           />
